@@ -28,7 +28,7 @@ const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, r
 		return () => {
 			document.removeEventListener("mousedown", handleClickOutside);
 		}
-   }, []);
+   }, [])
 
 
 	const handleDuplicate = () => {
@@ -88,7 +88,7 @@ const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, r
 								type="button"
 								role="menuitem"
 								onClick={() => {
-									handleDuplicate
+									handleDuplicate()
 									setOpenMenu(false)
 								}}
 							>Duplicate</button>
