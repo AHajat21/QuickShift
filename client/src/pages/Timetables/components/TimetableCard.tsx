@@ -7,7 +7,7 @@ type TimetableCardProps = {
 	t: Timetable
 	setTimetables: (updater: (prev: Timetable[]) => Timetable[]) => void
 	deleteTimetable: (id: string) => void
-	duplicateTimetable: (tId: string) => void
+	duplicateTimetable: (tId: string, weekCommencing: string) => void
 	renameTimetable: (tId: string, name: string, previousValue: string) => void
 }
 const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, renameTimetable}: TimetableCardProps) => {
@@ -32,7 +32,14 @@ const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, r
 
 
 	const handleDuplicate = () => {
-		
+		const weekCommencing = window.prompt("What date should this timetable be made for? (YYYY-MM-DD)")
+		if (weekCommencing === null) {
+			setOpenMenu(false)
+			return
+		}
+
+		duplicateTimetable(t.id, weekCommencing.trim())
+		setOpenMenu(false)
 	}
 	
 
@@ -81,7 +88,7 @@ const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, r
 								type="button"
 								role="menuitem"
 								onClick={() => {
-									duplicateTimetable(t.id)
+									handleDuplicate
 									setOpenMenu(false)
 								}}
 							>Duplicate</button>

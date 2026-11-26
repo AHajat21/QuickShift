@@ -60,8 +60,10 @@ const Timetables = () => {
 			} 
 		})
 	}
-	const duplicateTimetable = async (tId: string) => {
-		const promise = api.post(`/timetables/${tId}`)
+	const duplicateTimetable = async (tId: string, weekCommencing: string) => {
+		const promise = api.post(`/timetables/${tId}`, {
+			weekCommencing
+		})
 		toast.promise(promise, {
 			loading: "Duplicating timetable...",
 			success: (response) => {

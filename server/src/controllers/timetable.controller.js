@@ -66,7 +66,7 @@ export const createTimetable = async (req, res, next) => {
 
 export const duplicateTimetable = async (req, res, next) => {
 	const daysOfWeek = ["SUNDAY", "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY"]
-	const thisMonday = getMonday(new Date())
+	const thisMonday = getMonday(new Date(req.body.date))
 	const dayToDate = new Date(thisMonday)
 	try {
 		// ORIGINAL TIMETABLE
