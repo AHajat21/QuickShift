@@ -30,6 +30,12 @@ const TimetableCard = ({t, setTimetables, deleteTimetable, duplicateTimetable, r
 		}
    }, []);
 
+
+	const handleDuplicate = () => {
+		
+	}
+	
+
 	return (
 		<div key={t.id} className={styles.timetableCard} ref={menuContainerRef}>
 			<input 
