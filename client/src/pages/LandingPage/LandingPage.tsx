@@ -1,5 +1,49 @@
-import { Link } from 'react-router'
+import { Link, type MetaFunction } from 'react-router'
 import styles from './LandingPage.module.css'
+
+export const meta: MetaFunction = () => {
+	return [
+		{ title: "QuickShift | Free Staff Rota Software For Small Businesses" },
+		{
+			name: "description",
+			content: "Simplify staff scheduling with QuickShift. Create weekly staff rotas, manage employee availability and organise shifts with free, easy-to-use staff scheduling and rota software."
+		},
+		{
+			tagName: "link",
+			rel: "canonical",
+			href: "https://quick-shift-roan.vercel.app/"
+		},
+		{
+			property: "og:title",
+			content: "QuickShift | Free Staff Rota & Scheduling Software"
+		},
+		{
+			property: "og:description",
+			content: "Simplify staff scheduling with QuickShift. Create weekly staff rotas, manage employee availability and organise shifts with free, easy-to-use staff scheduling and rota software."
+		},
+		{
+			property: "og:type",
+			content: "website"
+		},
+		{
+			property: "og:url",
+			content: "https://quick-shift-roan.vercel.app/"
+		},
+		
+		{
+			name: "twitter:card",
+			content: "summary_large_image"
+		},
+		{
+			name: "twitter:title",
+			content: "Your page title"
+		},
+		{
+			name: "twitter:description",
+			content: "Your page description"
+		}
+   ]
+}
 
 const LandingPage = () => {
 	return (
@@ -27,7 +71,7 @@ const LandingPage = () => {
 				<div className={styles.heroContent}>
 					<span className={styles.eyebrow}>SIMPLE SHIFT MANAGEMENT</span>
 					<h1>
-						Your rotas. <br />
+						Simple staff rota management. <br />
 						<span>Simpler than ever.</span>
 					</h1>
 					<p className={styles.heroDescription}>
@@ -101,7 +145,7 @@ const LandingPage = () => {
 						
 						<h3><span>✓</span>Manage employee availabilties</h3>
 						<p>
-							For each employee, each day.
+							Keep track of when your employees are available to work.
 						</p>
 					</article>
 
@@ -112,7 +156,7 @@ const LandingPage = () => {
 						
 						<h3><span>✓</span> Create your timetables intuitively</h3>
 						<p>
-							Using your employee availabilities.
+							Organise weekly employee shifts and build staff rotas around your team's availabilities.
 						</p>
 					</article>
 
@@ -132,7 +176,7 @@ const LandingPage = () => {
 						</div>
 						<h3><span>✓</span>Download and share your timetables</h3>
 						<p>
-							To save time for your next timetable.
+							Easily download your weekly staff schedules and share them with your employees.
 						</p>
 					</article>
 
@@ -140,7 +184,7 @@ const LandingPage = () => {
 						<div className={styles.featureIcon}>🗓️</div>
 						<h3>...And so much more planned</h3>
 						<p>
-							Contact me to request specific features
+							Reach out to add any specific features you want to this list!
 						</p>
 					</article>
 				</div>

@@ -1,4 +1,4 @@
-import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router"
+import { Link, NavLink, Outlet, useLocation, useNavigate, type MetaFunction } from "react-router"
 
 import styles from './AppLayout.module.css'
 import { api } from "../services/api"
@@ -6,6 +6,15 @@ import { useAuth } from "../context/AuthContext.tsx"
 import { toast } from "sonner"
 import Sidebar from "./Sidebar.tsx"
 import { useEffect, useRef, useState } from "react"
+
+export const meta: MetaFunction = () => {
+	return [
+		{
+			name: "robots",
+			content: "noindex, nofollow"
+		}
+   ]
+}
 
 const AppLayout = () => {
 	const navigate = useNavigate()

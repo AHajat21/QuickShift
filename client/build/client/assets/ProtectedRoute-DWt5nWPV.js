@@ -1,0 +1,1 @@
+import{n as e,r as t,s as n,t as r}from"./jsx-runtime-CAMFscBd.js";import{n as i}from"./AuthContext-rx-qVQZ6.js";import{t as a}from"./LoadingPage-UArGtK63.js";var o=r(),s=n(()=>{let{user:n,loading:r}=i();return r?(0,o.jsx)(a,{}):n?(0,o.jsx)(t,{}):(0,o.jsx)(e,{to:`/register`,replace:!0})});export{s as default};
