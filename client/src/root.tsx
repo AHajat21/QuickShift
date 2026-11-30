@@ -6,7 +6,6 @@ import {
 	ScrollRestoration
 } from "react-router"
 
-import { AuthProvider } from "./context/AuthContext"
 import { Toaster } from "sonner"
 
 import "./index.css"
@@ -28,15 +27,12 @@ export function Layout({ children }: {
 				<Meta />
 				<Links />
 
-				<link rel="preconnect" href="https://fonts.googleapis.com" />
 				<link
-					rel="preconnect"
-					href="https://fonts.gstatic.com"
-					crossOrigin="anonymous"
-				/>
-				<link
-					href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
-					rel="stylesheet"
+					rel="preload"
+					href="/fonts/InterVariable.woff2"
+					as="font"
+					type="font/woff2"
+					crossOrigin="anonymous" 
 				/>
 			</head>
 
@@ -52,9 +48,9 @@ export function Layout({ children }: {
 
 export default function Root() {
 	return (
-		<AuthProvider>
+		<>
 			<Toaster position="top-right" richColors />
 			<Outlet />
-		</AuthProvider>
+		</>
 	)
 }

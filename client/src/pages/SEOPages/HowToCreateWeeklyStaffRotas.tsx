@@ -35,11 +35,11 @@ export const meta: MetaFunction = () => {
 		},
 		{
 			name: "twitter:title",
-			content: "Your page title"
+			content: "How to create a weekly staff rota | QuickShift"
 		},
 		{
 			name: "twitter:description",
-			content: "Your page description"
+			content: "Learn how to create an organised weekly staff rota, assign employee shifts and manage your team's working schedules effectively."
 		}
    ]
 }

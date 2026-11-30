@@ -35,11 +35,11 @@ export const meta: MetaFunction = () => {
 		},
 		{
 			name: "twitter:title",
-			content: "Your page title"
+			content: "How to manage employee availability effectively | QuickShift"
 		},
 		{
 			name: "twitter:description",
-			content: "Your page description"
+			content: "Learn how to organise employee availability, account for working preferences and make staff scheduling easier for your business."
 		}
    ]
 }

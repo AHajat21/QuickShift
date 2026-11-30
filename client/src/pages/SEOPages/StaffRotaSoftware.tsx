@@ -36,11 +36,11 @@ export const meta: MetaFunction = () => {
 		},
 		{
 			name: "twitter:title",
-			content: "Your page title"
+			content: "Staff Rota Software For Small Businesses | QuickShift"
 		},
 		{
 			name: "twitter:description",
-			content: "Your page description"
+			content: "Create weekly staff rotas, organise employee availability and manage shifts with straightforward staff scheduling software designed for small businesses."
 		}
    ]
 }

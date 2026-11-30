@@ -13,6 +13,9 @@ type Matches = [{
   id: "root";
   module: typeof import("../../root.js");
 }, {
+  id: "context/AuthContext";
+  module: typeof import("../../context/AuthContext.js");
+}, {
   id: "components/ProtectedRoute";
   module: typeof import("../../components/ProtectedRoute.js");
 }, {

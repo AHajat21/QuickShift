@@ -30,19 +30,19 @@ export default [
 		"./pages/SEOPages/CommonStaffSchedulingMistakes.tsx"
 	),
 
-	// Authentication pages
-	route("login", "./pages/Auth/Login.tsx"),
-	route("register", "./pages/Auth/Register.tsx"),
 
-	// Protected application pages
-	layout("./components/ProtectedRoute.tsx", [
-		layout("./layouts/AppLayout.tsx", [
-			route("dashboard", "./pages/Dashboard/Dashboard.tsx"),
-			route("timetables", "./pages/Timetables/Timetables.tsx"),
-			route("timetables/:timetableId", "./pages/Timetables/ManageTimetable.tsx"),
-			route("company", "./pages/Company/Company.tsx"),
-			route("availabilities", "./pages/Unavailabilities/Unavailabilities.tsx"),
-			route("settings", "./pages/Settings/SettingsPage.tsx")
+	layout("./context/AuthContext.tsx", [
+		route("login", "./pages/Auth/Login.tsx"),
+		route("register", "./pages/Auth/Register.tsx"),
+		layout("./components/ProtectedRoute.tsx", [
+			layout("./layouts/AppLayout.tsx", [
+				route("dashboard", "./pages/Dashboard/Dashboard.tsx"),
+				route("timetables", "./pages/Timetables/Timetables.tsx"),
+				route("timetables/:timetableId", "./pages/Timetables/ManageTimetable.tsx"),
+				route("company", "./pages/Company/Company.tsx"),
+				route("availabilities", "./pages/Unavailabilities/Unavailabilities.tsx"),
+				route("settings", "./pages/Settings/SettingsPage.tsx")
+			])
 		])
 	])
 ] satisfies RouteConfig

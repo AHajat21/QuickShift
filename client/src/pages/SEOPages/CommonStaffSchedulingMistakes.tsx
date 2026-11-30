@@ -35,11 +35,11 @@ export const meta: MetaFunction = () => {
 		},
 		{
 			name: "twitter:title",
-			content: "Your page title"
+			content: "7 common staff scheduling mistakes to avoid | QuickShift"
 		},
 		{
 			name: "twitter:description",
-			content: "Your page description"
+			content: "Discover common employee scheduling mistakes and learn how better planning and organisation can improve your staff rota management."
 		}
    ]
 }
