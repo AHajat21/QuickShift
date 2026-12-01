@@ -16,6 +16,16 @@ export function Layout({ children }: {
 	return (
 		<html lang="en">
 			<head>
+				<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TVDS3S3L" />
+				<script
+					dangerouslySetInnerHTML={{
+						__html: `
+							window.dataLayer = window.dataLayer || [];
+							function gtag(){dataLayer.push(arguments);}
+							gtag('js', new Date());
+						`
+					}}
+				/>
 				<meta charSet="UTF-8" />
 				<meta
 					name="viewport"

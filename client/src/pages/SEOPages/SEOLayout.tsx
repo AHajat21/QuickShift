@@ -24,8 +24,9 @@ const SEOPageLayout = ({
 				</Link>
 
 				<nav className={styles.navLinks}>
-					<Link to="/features">Features</Link>
-					<Link to="/staff-rota-software">Staff Rota Software</Link>
+					<Link to="/how-to-create-weekly-staff-rotas">How it works</Link> |
+					<Link to="/features">Features</Link> |
+					<Link to="/staff-rota-software">About</Link>
 				</nav>
 
 				<div className={styles.navActions}>

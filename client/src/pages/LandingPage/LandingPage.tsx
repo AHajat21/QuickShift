@@ -51,9 +51,9 @@ const LandingPage = () => {
 			<header className={styles.navBar}>
 				<Link to="/" className={styles.logo}>QuickShift</Link>
 				<nav className={styles.navLinks}>
-					<a href="#how-it-works">How it works</a> |
-					<a href="#features">Features</a> |
-					<a href="#about">About</a>
+					<Link to="/how-to-create-weekly-staff-rotas">How it works</Link> |
+					<Link to="/features">Features</Link> |
+					<Link to="/staff-rota-software">About</Link>
 				</nav>
 
 				<div className={styles.navActions}>
@@ -222,7 +222,7 @@ const LandingPage = () => {
 
 					<div className={styles.footerLinks}>
 						<div>
-							<h4>Explore</h4>
+							<h1>Explore</h1>
 							<a href="#features">Features</a>
 							<a href="#how-it-works">How it works</a>
 							<a href="#about">About</a>
