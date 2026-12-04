@@ -29,6 +29,10 @@ export const meta: MetaFunction = () => {
 			property: "og:url",
 			content: "https://quick-shift-roan.vercel.app/staff-rota-software"
 		},
+		{
+			property: "og:image",
+			content: "images/add-shift-demo.png"
+		},
 
 		{
 			name: "twitter:card",

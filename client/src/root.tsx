@@ -32,13 +32,13 @@ export function Layout({ children }: {
 					content="width=device-width, initial-scale=1.0"
 				/>
 
-				<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+				<link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
 				<Meta />
 				<Links />
 
 				<link
-					rel="preload"
+					rel="prefetch"
 					href="/fonts/InterVariable.woff2"
 					as="font"
 					type="font/woff2"

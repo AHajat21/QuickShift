@@ -30,6 +30,11 @@ export const meta: MetaFunction = () => {
 			content: "https://quick-shift-roan.vercel.app/common-staff-scheduling-mistakes"
 		},
 		{
+			property: "og:image",
+			content: "images/add-shift-demo.png"
+		},
+		
+		{
 			name: "twitter:card",
 			content: "summary_large_image"
 		},

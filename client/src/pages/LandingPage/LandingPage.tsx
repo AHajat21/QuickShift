@@ -29,6 +29,10 @@ export const meta: MetaFunction = () => {
 			property: "og:url",
 			content: "https://quick-shift-roan.vercel.app/"
 		},
+		{
+			property: "og:image",
+			content: "images/add-shift-demo.png"
+		},
 		
 		{
 			name: "twitter:card",
@@ -68,26 +72,46 @@ const LandingPage = () => {
 
 
 			<section className={styles.hero}>
-				<div className={styles.heroContent}>
-					<span className={styles.eyebrow}>SIMPLE SHIFT MANAGEMENT</span>
-					<h1>
-						Simple staff rota management. <br />
-						<span>Simpler than ever.</span>
-					</h1>
-					<p className={styles.heroDescription}>
-						Create weekly timetables and organise employee availability in one place.
-					</p>
+				<div className={styles.heroContainer}>
+					<div className={styles.heroContent}>
+						<span className={styles.eyebrow}>SIMPLE SHIFT MANAGEMENT</span>
+						<h1>
+							Simple staff rota management. <br />
+							<span>Simpler than ever.</span>
+						</h1>
 
-					<div className={styles.heroActions}>
-						<Link to="/register" className={styles.primaryButton}>
-							Get Started for free <span aria-hidden="true">→</span>
-						</Link>
-						<a href="#features" className={styles.secondaryButton}>
-							Explore Features
-						</a>
+						<p className={styles.heroDescription}>
+							Create weekly timetables and organise employee availability in one place.
+						</p>
+
+						<div className={styles.heroActions}>
+							<Link to="/register" className={styles.primaryButton}>
+								Get Started for free <span aria-hidden="true">→</span>
+							</Link>
+
+							<a href="#features" className={styles.secondaryButton}>
+								Explore Features
+							</a>
+						</div>
+
+						<div className={styles.heroNote}>
+							Built for small businesses.
+						</div>
 					</div>
 
-					<div className={styles.heroNote}>Built for small businesses.</div>
+					<div className={styles.heroVisual}>
+						<video
+							autoPlay
+							muted
+							loop
+							playsInline
+							preload="metadata"
+							poster="/images/add-shift-demo.png"
+							aria-hidden="true"
+						>
+							<source src="/videos/add-shift-demo.mp4" type="video/mp4" />
+						</video>
+					</div>
 				</div>
 			</section>
 
