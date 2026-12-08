@@ -3,11 +3,11 @@ import { api } from '../../services/api'
 
 import styles from './Timetables.module.css'
 import { toast } from 'sonner'
-import ErrorPage from '../ErrorPage/ErrorPage'
-import LoadingPage from '../LoadingPage/LoadingPage'
+import ErrorPage from '../../states/ErrorPage/ErrorPage'
+import LoadingPage from '../../states/LoadingPage/LoadingPage'
 import TimetableCard from './components/TimetableCard'
-import { useAuth } from '../../context/AuthContext'
-import CreateCompanyPage from '../CreateCompanyPage/CreateCompany'
+import { useAuth } from '../../context/AuthProvider'
+import CreateCompanyPage from '../../states/CreateCompanyPage/CreateCompany'
 
 
 const Timetables = () => {

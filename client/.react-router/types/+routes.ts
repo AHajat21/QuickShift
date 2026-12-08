@@ -86,10 +86,6 @@ type RouteFiles = {
     id: "pages/SEOPages/CommonStaffSchedulingMistakes";
     page: "/common-staff-scheduling-mistakes";
   };
-  "./context/AuthContext.tsx": {
-    id: "context/AuthContext";
-    page: "/login" | "/register" | "/dashboard" | "/timetables" | "/timetables/:timetableId" | "/company" | "/availabilities" | "/settings";
-  };
   "./pages/Auth/Login.tsx": {
     id: "pages/Auth/Login";
     page: "/login";
@@ -140,7 +136,6 @@ type RouteModules = {
   "pages/SEOPages/HowToManageEmployeeAvailability": typeof import("./src/./pages/SEOPages/HowToManageEmployeeAvailability.tsx");
   "pages/SEOPages/HowToCreateWeeklyStaffRotas": typeof import("./src/./pages/SEOPages/HowToCreateWeeklyStaffRotas.tsx");
   "pages/SEOPages/CommonStaffSchedulingMistakes": typeof import("./src/./pages/SEOPages/CommonStaffSchedulingMistakes.tsx");
-  "context/AuthContext": typeof import("./src/./context/AuthContext.tsx");
   "pages/Auth/Login": typeof import("./src/./pages/Auth/Login.tsx");
   "pages/Auth/Register": typeof import("./src/./pages/Auth/Register.tsx");
   "components/ProtectedRoute": typeof import("./src/./components/ProtectedRoute.tsx");

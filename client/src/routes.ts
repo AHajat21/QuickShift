@@ -31,7 +31,6 @@ export default [
 	),
 
 
-	layout("./context/AuthContext.tsx", [
 		route("login", "./pages/Auth/Login.tsx"),
 		route("register", "./pages/Auth/Register.tsx"),
 		layout("./components/ProtectedRoute.tsx", [
@@ -44,5 +43,4 @@ export default [
 				route("settings", "./pages/Settings/SettingsPage.tsx")
 			])
 		])
-	])
 ] satisfies RouteConfig

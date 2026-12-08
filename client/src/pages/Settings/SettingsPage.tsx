@@ -1,6 +1,6 @@
 import { useEffect, useState, type SubmitEvent } from 'react'
 import { api } from '../../services/api.ts'
-import { useAuth } from '../../context/AuthContext.tsx'
+import { useAuth } from '../../context/AuthProvider.tsx'
 import { toast } from 'sonner'
 
 import styles from './SettingsPage.module.css'

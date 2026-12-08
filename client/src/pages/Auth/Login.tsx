@@ -1,7 +1,7 @@
 import { type SubmitEvent, useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router'
 import { api } from '../../services/api.ts'
-import { useAuth } from '../../context/AuthContext.tsx'
+import { useAuth } from '../../context/AuthProvider.tsx'
 import { toast } from 'sonner'
 
 import styles from './Login.module.css'

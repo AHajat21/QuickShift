@@ -1,6 +1,6 @@
 import { Navigate, Outlet } from "react-router"
-import { useAuth } from "../context/AuthContext"
-import LoadingPage from "../pages/LoadingPage/LoadingPage"
+import { useAuth } from "../context/AuthProvider"
+import LoadingPage from "../states/LoadingPage/LoadingPage"
 
 const ProtectedRoute = () => {
 	const { user, loading } = useAuth()

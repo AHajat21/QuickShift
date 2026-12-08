@@ -53,51 +53,46 @@ const CommonStaffSchedulingMistakes = () => {
 	return (
 		<SEOPageLayout
 			eyebrow="STAFF SCHEDULING GUIDE"
-			title="7 common staff scheduling mistakes to avoid"
-			description="Discover common employee scheduling mistakes and learn how better planning and organisation can improve your staff rota management."
+			title="5 common staff scheduling mistakes to avoid"
+			description="Discover common employee scheduling mistakes. Learn how better planning and organisation can improve your staff rota management."
 		>
 
 			<section>
 				<h2>Why effective staff scheduling matters</h2>
 
 				<p>
-					Creating staff schedules is an important
-					responsibility for managers, particularly
-					in businesses where employees work different
-					shifts throughout the week.
+					As a manager, creating schedules is an important responsibility,
+					particularly when trying to meet the requests of individual employees.
 				</p>
 
 				<p>
 					Poor scheduling can lead to confusion,
-					unnecessary changes and difficulties
-					maintaining adequate staffing levels.
+					unhappy employees and suboptimal workflows.
 				</p>
 
 				<p>
-					Here are seven common mistakes worth avoiding.
+					Here are five common mistakes worth avoiding.
 				</p>
 			</section>
 
 
 			<section>
-				<h2>1. Ignoring employee availability</h2>
+				<h2>1. Prioritising availabilities of all your employees</h2>
 
 				<p>
-					One of the most common scheduling mistakes
-					is assigning shifts without properly
-					considering employee availability.
+					Keeping your employee availability information organised
+					and at hand when creating your rota is crucial.
+				</p>				
+
+				<p>
+					It is a manager's duty to meet the requests of employees where possible
+					however, it's not uncommon for multiple employees to have overlapping requests.
 				</p>
 
 				<p>
-					This can result in employees being assigned
-					shifts they cannot work, creating additional
-					work for managers.
+					In this situation i
 				</p>
 
-				<p>
-					Keep availability information organised
-					and review it before creating your rota.
-				</p>
 			</section>
 
 
@@ -106,7 +101,7 @@ const CommonStaffSchedulingMistakes = () => {
 
 				<p>
 					Leaving staff scheduling until the last
-					minute can create unnecessary pressure.
+					minute always creates unnecessary pressure.
 				</p>
 
 				<p>
@@ -185,22 +180,6 @@ const CommonStaffSchedulingMistakes = () => {
 					Keeping employee information, availability
 					and schedules organised in one place
 					can make the process easier to manage.
-				</p>
-			</section>
-
-
-			<section>
-				<h2>7. Failing to review completed schedules</h2>
-
-				<p>
-					Before sharing a rota, take the time
-					to review the entire schedule.
-				</p>
-
-				<p>
-					Check for missing shifts, overlapping
-					assignments, availability conflicts
-					and uneven distribution of working hours.
 				</p>
 			</section>
 

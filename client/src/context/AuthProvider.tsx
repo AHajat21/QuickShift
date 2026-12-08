@@ -34,6 +34,7 @@ export const AuthProvider = () => {
 	return (
 		<AuthContext.Provider value={{ user, setUser, loading }}>
 			<Outlet />
+			
 		</AuthContext.Provider>
 	)
 }

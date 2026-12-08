@@ -68,10 +68,9 @@
 
 .contentCard,
 .addEmployeeCard {
-	width: 100%;
 	max-width: 900px;
 	border: 1px solid var(--border);
-	border-radius: 16px;
+	border-radius: 12px;
 	background: var(--surface);
 	box-shadow: 0 5px 18px rgba(32, 64, 45, 0.045);
 }

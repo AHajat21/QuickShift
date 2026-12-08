@@ -9,6 +9,7 @@ import {
 import { Toaster } from "sonner"
 
 import "./index.css"
+import AuthProvider from "./context/AuthProvider"
 
 export function Layout({ children }: {
 	children: React.ReactNode
@@ -59,8 +60,7 @@ export function Layout({ children }: {
 export default function Root() {
 	return (
 		<>
-			<Toaster position="top-right" richColors />
-			<Outlet />
+			<AuthProvider />
 		</>
 	)
 }

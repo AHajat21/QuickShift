@@ -2,7 +2,7 @@ import { Link, NavLink, Outlet, useLocation, useNavigate, type MetaFunction } fr
 
 import styles from './AppLayout.module.css'
 import { api } from "../services/api"
-import { useAuth } from "../context/AuthContext.tsx"
+import { useAuth } from "../context/AuthProvider.tsx"
 import { toast } from "sonner"
 import Sidebar from "./Sidebar.tsx"
 import { useEffect, useRef, useState } from "react"
