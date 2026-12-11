@@ -17,6 +17,20 @@ html, body, #root {
 	min-height: 100%;
 }
 :root {
+	--color-primary: #376952;
+	--color-primary-light: #edf3f0;
+
+	--color-text: #243247;
+	--color-text-secondary: #718094;
+
+	--color-border: #e0e7ee;
+	--color-background: #f7f9fb;
+	--color-surface: #ffffff;
+
+	--radius-small: 6px;
+	--radius-medium: 8px;
+	--radius-large: 12px;
+
 	font-family: 'Inter', sans-serif;
 	font-synthesis: none;
 }

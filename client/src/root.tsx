@@ -60,6 +60,7 @@ export function Layout({ children }: {
 export default function Root() {
 	return (
 		<>
+			<Toaster />
 			<AuthProvider />
 		</>
 	)
